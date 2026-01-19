@@ -1,0 +1,532 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		/* App Source Files */
+		001A00001 /* MomentApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001A00002; };
+		001A00003 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001A00004; };
+		001A00005 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001A00006; };
+		001A00007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 001A00008; };
+
+		/* Manager Files */
+		002A00001 /* StatusBarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002A00002; };
+		002A00003 /* WindowManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002A00004; };
+		002A00005 /* TimerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002A00006; };
+		002A00007 /* SettingsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002A00008; };
+		002A00009 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002A0000A; };
+		002A0000B /* AppTrackingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002A0000C; };
+
+		/* Model Files */
+		003A00001 /* TimerSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 003A00002; };
+		003A00003 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = 003A00004; };
+		003A00005 /* AppUsageRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 003A00006; };
+
+		/* View Files */
+		004A00001 /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 004A00002; };
+		004A00003 /* SessionHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 004A00004; };
+		004A00005 /* AnalyticsDashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 004A00006; };
+		004A00007 /* ProjectListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 004A00008; };
+		004A00009 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 004A0000A; };
+		004A0000B /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 004A0000C; };
+
+		/* Utility Files */
+		005A00001 /* AccessibilityHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 005A00002; };
+		005A00003 /* ExportManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 005A00004; };
+		005A00005 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 005A00006; };
+		005A00007 /* TimeInterval+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 005A00008; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		/* App Bundle */
+		001000001 /* Moment.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Moment.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+		/* App Source Files */
+		001A00002 /* MomentApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MomentApp.swift; sourceTree = "<group>"; };
+		001A00004 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		001A00006 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		001A00008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		001A0000A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		001A0000C /* Moment.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Moment.entitlements; sourceTree = "<group>"; };
+
+		/* Manager Files */
+		002A00002 /* StatusBarManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarManager.swift; sourceTree = "<group>"; };
+		002A00004 /* WindowManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowManager.swift; sourceTree = "<group>"; };
+		002A00006 /* TimerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerManager.swift; sourceTree = "<group>"; };
+		002A00008 /* SettingsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsManager.swift; sourceTree = "<group>"; };
+		002A0000A /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		002A0000C /* AppTrackingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTrackingManager.swift; sourceTree = "<group>"; };
+
+		/* Model Files */
+		003A00002 /* TimerSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerSession.swift; sourceTree = "<group>"; };
+		003A00004 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		003A00006 /* AppUsageRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUsageRecord.swift; sourceTree = "<group>"; };
+
+		/* View Files */
+		004A00002 /* TimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+		004A00004 /* SessionHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionHistoryView.swift; sourceTree = "<group>"; };
+		004A00006 /* AnalyticsDashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsDashboard.swift; sourceTree = "<group>"; };
+		004A00008 /* ProjectListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectListView.swift; sourceTree = "<group>"; };
+		004A0000A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		004A0000C /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+
+		/* Utility Files */
+		005A00002 /* AccessibilityHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityHelper.swift; sourceTree = "<group>"; };
+		005A00004 /* ExportManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportManager.swift; sourceTree = "<group>"; };
+		005A00006 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		005A00008 /* TimeInterval+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TimeInterval+Extensions.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		001000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		001000003 = {
+			isa = PBXGroup;
+			children = (
+				001000004 /* Moment */,
+				001000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		001000004 /* Moment */ = {
+			isa = PBXGroup;
+			children = (
+				001A00002 /* MomentApp.swift */,
+				001A00004 /* AppDelegate.swift */,
+				001A0000A /* Info.plist */,
+				001A0000C /* Moment.entitlements */,
+				002000001 /* Managers */,
+				003000001 /* Models */,
+				004000001 /* Views */,
+				005000001 /* Utilities */,
+				006000001 /* Resources */,
+			);
+			path = Moment;
+			sourceTree = "<group>";
+		};
+		001000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				001000001 /* Moment.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		002000001 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				002A00002 /* StatusBarManager.swift */,
+				002A00004 /* WindowManager.swift */,
+				002A00006 /* TimerManager.swift */,
+				002A00008 /* SettingsManager.swift */,
+				002A0000A /* NotificationManager.swift */,
+				002A0000C /* AppTrackingManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		003000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				003A00002 /* TimerSession.swift */,
+				003A00004 /* Project.swift */,
+				003A00006 /* AppUsageRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		004000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				001A00006 /* ContentView.swift */,
+				004000002 /* MainWindow */,
+				004000003 /* History */,
+				004000004 /* Analytics */,
+				004000005 /* Projects */,
+				004000006 /* Settings */,
+				004000007 /* Onboarding */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		004000002 /* MainWindow */ = {
+			isa = PBXGroup;
+			children = (
+				004A00002 /* TimerView.swift */,
+			);
+			path = MainWindow;
+			sourceTree = "<group>";
+		};
+		004000003 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				004A00004 /* SessionHistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		004000004 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				004A00006 /* AnalyticsDashboard.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		004000005 /* Projects */ = {
+			isa = PBXGroup;
+			children = (
+				004A00008 /* ProjectListView.swift */,
+			);
+			path = Projects;
+			sourceTree = "<group>";
+		};
+		004000006 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				004A0000A /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		004000007 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				004A0000C /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		005000001 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				005A00002 /* AccessibilityHelper.swift */,
+				005A00004 /* ExportManager.swift */,
+				005000002 /* Extensions */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		005000002 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				005A00006 /* Date+Extensions.swift */,
+				005A00008 /* TimeInterval+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		006000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				001A00008 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		001000006 /* Moment */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 001000007;
+			buildPhases = (
+				001000008 /* Sources */,
+				001000002 /* Frameworks */,
+				001000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Moment;
+			productName = Moment;
+			productReference = 001000001 /* Moment.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00100000A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					001000006 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 00100000B;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 001000003;
+			productRefGroup = 001000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				001000006 /* Moment */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		001000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				001A00007 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		001000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				001A00001 /* MomentApp.swift in Sources */,
+				001A00003 /* AppDelegate.swift in Sources */,
+				001A00005 /* ContentView.swift in Sources */,
+				002A00001 /* StatusBarManager.swift in Sources */,
+				002A00003 /* WindowManager.swift in Sources */,
+				002A00005 /* TimerManager.swift in Sources */,
+				002A00007 /* SettingsManager.swift in Sources */,
+				002A00009 /* NotificationManager.swift in Sources */,
+				002A0000B /* AppTrackingManager.swift in Sources */,
+				003A00001 /* TimerSession.swift in Sources */,
+				003A00003 /* Project.swift in Sources */,
+				003A00005 /* AppUsageRecord.swift in Sources */,
+				004A00001 /* TimerView.swift in Sources */,
+				004A00003 /* SessionHistoryView.swift in Sources */,
+				004A00005 /* AnalyticsDashboard.swift in Sources */,
+				004A00007 /* ProjectListView.swift in Sources */,
+				004A00009 /* SettingsView.swift in Sources */,
+				004A0000B /* OnboardingView.swift in Sources */,
+				005A00001 /* AccessibilityHelper.swift in Sources */,
+				005A00003 /* ExportManager.swift in Sources */,
+				005A00005 /* Date+Extensions.swift in Sources */,
+				005A00007 /* TimeInterval+Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00100000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		00100000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		00100000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Moment/Moment.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Moment/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Moment;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moment.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00100000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Moment/Moment.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Moment/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Moment;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moment.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		001000007 /* Build configuration list for PBXNativeTarget "Moment" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00100000E /* Debug */,
+				00100000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00100000B /* Build configuration list for PBXProject "Moment" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00100000C /* Debug */,
+				00100000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 00100000A /* Project object */;
+}
