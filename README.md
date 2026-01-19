@@ -151,4 +151,4 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-Made with focus by the Moment team
+Made with focus by AV
