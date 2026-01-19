@@ -19,6 +19,8 @@ A feature-rich, local-first Pomodoro timer app for macOS with app usage tracking
 🍅 18:32  ← Menu bar with countdown
 ```
 
+![Moment App](assets/image_1.png)
+
 ## Requirements
 
 - macOS 14.0 (Sonoma) or later
